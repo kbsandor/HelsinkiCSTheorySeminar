@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Slack List column contract",
+  "type": "object",
+  "required": ["Date", "Time", "Location", "Speaker", "Status"],
+  "properties": {
+    "Date": {"type": "string", "format": "date"},
+    "Time": {"type": "string"},
+    "Location": {"type": "string"},
+    "Online link": {"type": "string"},
+    "Speaker": {"type": "string"},
+    "Affiliation": {"type": "string"},
+    "Status": {"type": "string"},
+    "Title": {"type": "string"},
+    "Public note": {"type": "string"}
+  },
+  "additionalProperties": false
+}

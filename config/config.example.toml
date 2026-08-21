@@ -1,0 +1,44 @@
+version = 1
+
+[slack]
+workspace = "<workspace-id>"
+channel = "<channel-id>"
+list_id = "<slack-list-id>"
+canvas_id = "<channel-canvas-id>"
+credential_env = "SEMINAR_SLACK_TOKEN"
+
+[website]
+public_url = "https://research.cs.aalto.fi/theory/seminar/seminar.html"
+ssh_host = "maggy.cs.aalto.fi"
+ssh_user = "<ssh-user>"
+content_path = "<exact-server-path>"
+generated_start_marker = "<!-- SEMINAR_AGENT:START -->"
+generated_end_marker = "<!-- SEMINAR_AGENT:END -->"
+
+[email]
+backend = "eml"
+sender = "<sender-address>"
+mailing_list = "<seminar-mailing-list>"
+output_directory = "outgoing-mail"
+
+[sources]
+algorithms_fi = "https://algorithms.fi/"
+seminar_archive = "https://research.cs.aalto.fi/theory/seminar/seminar.html"
+theory_days_archive = "<theory-days-archive-url>"
+
+[policies]
+timezone = "Europe/Helsinki"
+default_duration_minutes = 60
+announcement_days_before = 6
+allow_announcement_without_abstract = true
+slack_reminder_minutes_before = 20
+speaker_search_primary_months = 12
+speaker_search_fallback_months = 24
+talk_gap_months = 18
+arxiv_monitor_weekday = "MON"
+
+[paths]
+private_state = "state/private/talks.toml"
+dashboard = "state/private/dashboard.md"
+audit_log = "logs/audit.jsonl"
+templates = "templates"

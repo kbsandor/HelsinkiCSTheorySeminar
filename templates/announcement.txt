@@ -1,0 +1,15 @@
+Dear all,
+
+The next Helsinki CS Theory Seminar talk will be given by {speaker}{affiliation_clause}.
+
+Title: {title}
+Time: {date_display}, {start_time} ({timezone})
+Location: {location}
+Online: {online_url}
+
+Abstract
+--------
+{abstract}
+
+Best regards,
+Helsinki CS Theory Seminar organizers

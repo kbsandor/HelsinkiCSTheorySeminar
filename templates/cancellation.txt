@@ -1,0 +1,1 @@
+The Helsinki CS Theory Seminar talk by {speaker}, scheduled for {date_display} at {start_time}, has been cancelled.

@@ -1,0 +1,13 @@
+talk_id = "2026-09-16-ada-lovelace"
+status = "confirmed"
+date = "2026-09-16"
+start_time = "14:15"
+timezone = "Europe/Helsinki"
+duration_minutes = 60
+location = "T6, Konemiehentie 2"
+online_url = "https://example.invalid/zoom-placeholder"
+speaker = "Ada Lovelace"
+affiliation = "Example University"
+title = "Analytical Engines and Algorithms"
+abstract = "A sample abstract used only for tests and dry-run demonstrations."
+calendar_sequence = 0

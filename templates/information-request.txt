@@ -1,0 +1,10 @@
+Dear {speaker},
+
+Thank you for agreeing to speak at the Helsinki CS Theory Seminar on {date_display}.
+
+Could you please send us your talk title, abstract, and current affiliation? Please also confirm whether you will speak in person or remotely.
+
+The planned time is {start_time} ({timezone}) and the current location is {location}.
+
+Best regards,
+Helsinki CS Theory Seminar organizers

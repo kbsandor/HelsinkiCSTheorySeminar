@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.coverage
+dist/
+build/
+*.egg-info/
+
+# Private operational data and generated output
+state/private/
+logs/*.jsonl
+outgoing-mail/*.eml
+outgoing-mail/*.ics
+website-snapshots/
+.env
