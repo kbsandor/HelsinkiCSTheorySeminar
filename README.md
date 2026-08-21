@@ -39,6 +39,10 @@ Use `PYTHONPATH=src python -m seminar_agent.cli ...` if you do not want an edita
 
 Thunderbird instructions are in [docs/thunderbird-eml.md](docs/thunderbird-eml.md).
 
+## Speaker leads
+
+The public-information review queue is in [leads/speaker-leads.md](leads/speaker-leads.md). An agent can refresh it with the `community-talk-gap-finder` skill. That workflow compares stable paper identifiers and then reviews authors, abstracts, results, and talk materials, because a seminar talk may use a different or preliminary title. It does not contact speakers or alter the schedule.
+
 ## Safety boundary
 
 The pilot has no live mutation commands. `website-diff` writes a local patch, `render-mail` writes drafts, and `slack-check` performs read-only API checks. Private state, tokens, generated mail, website snapshots, and audit logs are ignored by Git.
